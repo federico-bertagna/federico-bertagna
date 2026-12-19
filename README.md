@@ -15,11 +15,7 @@ I structure cross-border deals for family offices, investment funds and corporat
 |---|---|---|---|
 | [**Dorman Products (DORM)**](https://github.com/federico-bertagna/dorm-equity-research) | Equity research initiation, Dec 2026 | **Hold, PT $126 (−7%).** Best-in-class margins are already in the price, and FY2026 EPS is flattered by a one-off tariff refund. | [Report (PDF)](https://github.com/federico-bertagna/dorm-equity-research/blob/main/report/Dorman-Products-DORM-Initiation-Dec-2026.pdf) · [Model (Excel)](https://github.com/federico-bertagna/dorm-equity-research/blob/main/model/Dorman-Products-DORM-Model-Dec-2026.xlsx) |
 
-## In every project
-
-- **The bottom line first**: the investment question and the answer in two lines.
-- **The full report as a PDF**, readable in the browser.
-- **The working model** to download and audit.
+---
 
 ## Toolkit
 

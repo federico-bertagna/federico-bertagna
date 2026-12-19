@@ -4,7 +4,7 @@
 
 I structure cross-border deals for family offices, investment funds and corporates, and I run every engagement end-to-end, from data gathering to the final deliverable. This page collects the independent investment research and modelling I do outside my day job.
 
-📍 Luxembourg · 🇪🇺 Italian citizen · 🗣️ English, Italian, Spanish, French, German
+Italian citizen (EU) · English, Italian, Spanish, French, German
 🔗 [LinkedIn](https://linkedin.com/in/federico-bertagna)
 
 ---
